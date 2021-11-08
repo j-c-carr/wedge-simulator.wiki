@@ -4,7 +4,7 @@ The essential functionality of the `coeval-simulator` folder is to generate coev
 
 #### 1. Specify parameters in config file
 
-All of the parameters used to generate `21cmfast` coeval boxes are specified in the YAML file that is passed to the python script when executing the program. For example (from the `coeval-simulator/in/config.yml` file), is,
+All of the parameters used to generate `21cmfast` coeval boxes are specified in the YAML file that is passed to the python script when executing the program. An example (from the `coeval-simulator/in/config.yml` file) is,
 ```
 ---
 # MUST have HII_DIM, BOX_LEN, and random_seed parameters
