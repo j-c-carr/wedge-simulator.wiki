@@ -13,7 +13,7 @@ ic_kwargs:
     random_seed: 42242
 redshifts: [8.0, 8.5, 9.0]
 ```
-#### 2. Generate coeval boxes* using `CoevalManager.generate_coeval_boxes`, ran from `main.py`. 
+#### 2. Generate coeval boxes using `CoevalManager.generate_coeval_boxes`, ran from `main.py`. 
 
 With the configuration parameters, the code will create a `p21c.InitialConditions` object, and then use that to generate coeval boxes at different redshifts. Only the brightness temperature boxes stored for later use. **IMPORTANT: brightness temperature boxes are transposed so that the line of sight is along axis 0**.
 
