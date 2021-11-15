@@ -19,7 +19,7 @@ With the configuration parameters, the code will create a `p21c.InitialCondition
 
 #### 3. Remove the wedge modes using `FourierManager.remove_wedge`.
 
-Once the coeval boxes are generated, their wedge modes are removed in fourier space. This is done in the `FourierManager.remove_wedge` function. First the smooth foregrounds are removed using `coeval_bar`, and then the wedge-shaped region is removed using `coeval_sweep`. The angle of the wedge in cylindrical $k$-space is calculated according to [Liu et al., 2014](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.90.023018), and is a function of redshift.
+Once the coeval boxes are generated, their wedge modes are removed in fourier space. This is done in the `FourierManager.remove_wedge` function. First the smooth foregrounds are removed using `coeval_bar`, and then the wedge-shaped region is removed using `coeval_sweep`. The angle of the wedge in cylindrical $k$-space is calculated according to [Liu et al., 2014](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.90.023018) (Eq. 13), and is a function of redshift.
 
 #### 4. Save everything to an `h5py` file.
 
