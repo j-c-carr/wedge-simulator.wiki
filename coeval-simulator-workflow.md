@@ -22,7 +22,7 @@ With the configuration parameters, the code will create a `p21c.InitialCondition
 Once the coeval boxes are generated, their wedge modes are removed in fourier space. This is done in the `FourierManager.remove_wedge` function. First the smooth foregrounds are removed using `coeval_bar`, and then the wedge-shaped region is removed using `coeval_sweep`. The angle of the wedge in cylindrical Fourier space is calculated for each redshift according to [Liu et al., 2014](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.90.023018) (Eq. 13).
 #### 4. Save everything to an `h5py` file.
 
-Lastly, the original coeval boxes (technically just brightness temperature boxes) and their wedge-removed counterparts are saved to an `h5py` file (the name/location of which is specified by the user when they run the python script) in the `make_coeval_dset` function (found in `main.py`). It also saves the corresponding redshift of each box as well as the `p21c.InitialConditions` parameters that were used to generate the boxes. 
+Lastly, the original brightness temperature boxes (taken from the coeval boxes) and their wedge-removed counterparts are saved to an `h5py` file in the `save_coeval_dset` function (found in `main.py`. The name/location of the dataset is specified by the user when they run the python script. The `h5py` dataset will also contain the redshifts of each box as well as the `p21c.InitialConditions` parameters that were used to generate the boxes.
 
 If everything was successful, the final output should look something like:
 ```
