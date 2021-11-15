@@ -15,7 +15,7 @@ redshifts: [8.0, 8.5, 9.0]
 ```
 #### 2. Generate coeval boxes using `CoevalManager.generate_coeval_boxes`.
 
-With the configuration parameters, the code will create a `p21c.InitialConditions` object, and then use that to generate coeval boxes at different redshifts. Only the brightness temperature boxes stored for later use. **IMPORTANT: brightness temperature boxes are transposed so that the line of sight is along axis 0**.
+With the configuration parameters, the code will create a `p21c.InitialConditions` object, and then use that to generate coeval boxes at different redshifts. **IMPORTANT: brightness temperature boxes and ionized boxes are transposed so that the line of sight is along axis 0**.
 
 #### 3. Remove the wedge modes using `FourierManager.remove_wedge`.
 
